@@ -60,8 +60,8 @@ docs/       wiring diagram, photos and results
 ## Getting started
 
 ```bash
-git clone https://github.com/bulletgowee/emg-prosthetic-hand.git
-cd emg-prosthetic-hand
+git clone https://github.com/Achal-modi/EMG-prosthetic-hand.git
+cd EMG-prosthetic-hand
 python -m venv .venv
 .venv\Scripts\activate
 pip install numpy pandas matplotlib pyserial scikit-learn pyqtgraph PySide6
